@@ -1,0 +1,435 @@
+{
+  "condition": {
+    "id": "EFB-001-constrained",
+    "caseId": "EFB-001",
+    "capacity": 2
+  },
+  "revision": "baseline",
+  "measured": true,
+  "successes": 12,
+  "expectedOperations": 12,
+  "error": null,
+  "warmup": {
+    "successes": 3,
+    "tally": {
+      "attempts": 6,
+      "completed": 6,
+      "failed": 0,
+      "pending": 0,
+      "byStage": {
+        "profile": {
+          "attempts": 3,
+          "completed": 3,
+          "failed": 0,
+          "pending": 0
+        },
+        "metadata": {
+          "attempts": 3,
+          "completed": 3,
+          "failed": 0,
+          "pending": 0
+        }
+      }
+    }
+  },
+  "wallMs": 371.64969999999994,
+  "wallPerSuccessMs": 30.970808333333327,
+  "cpuUs": 0,
+  "cpuPerSuccessUs": 0,
+  "throughputPerSec": 32.28846949156693,
+  "p95Ms": 32.5197,
+  "latencyMs": [
+    30.201999999999998,
+    32.5197,
+    31.338700000000017,
+    30.886600000000044,
+    30.946000000000026,
+    31.09559999999999,
+    30.8981,
+    31.082600000000014,
+    31.09390000000002,
+    30.292399999999986,
+    30.12779999999998,
+    31.04759999999999
+  ],
+  "memoryStart": {
+    "rss": 67063808,
+    "heapTotal": 12533760,
+    "heapUsed": 9568504,
+    "external": 8698778,
+    "arrayBuffers": 18903
+  },
+  "memoryEnd": {
+    "rss": 67166208,
+    "heapTotal": 12533760,
+    "heapUsed": 9844848,
+    "external": 8698778,
+    "arrayBuffers": 18903
+  },
+  "service": {
+    "capacity": 2,
+    "peakActive": 2,
+    "active": 0,
+    "pending": 0
+  },
+  "tally": {
+    "attempts": 24,
+    "completed": 24,
+    "failed": 0,
+    "pending": 0,
+    "byStage": {
+      "profile": {
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "pending": 0
+      },
+      "metadata": {
+        "attempts": 12,
+        "completed": 12,
+        "failed": 0,
+        "pending": 0
+      }
+    }
+  },
+  "commits": [],
+  "recovery": null,
+  "ledger": [
+    {
+      "operationId": 0,
+      "stage": "profile",
+      "attempt": 1,
+      "ordinal": 1,
+      "plannedMs": 12,
+      "enqueuedMs": 173.6293,
+      "startedMs": 173.653,
+      "finishedMs": 188.623,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 0,
+      "stage": "metadata",
+      "attempt": 1,
+      "ordinal": 2,
+      "plannedMs": 24,
+      "enqueuedMs": 173.6409,
+      "startedMs": 173.6775,
+      "finishedMs": 203.7526,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 1,
+      "stage": "profile",
+      "attempt": 1,
+      "ordinal": 3,
+      "plannedMs": 12,
+      "enqueuedMs": 203.8365,
+      "startedMs": 203.8627,
+      "finishedMs": 219.8397,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 1,
+      "stage": "metadata",
+      "attempt": 1,
+      "ordinal": 4,
+      "plannedMs": 24,
+      "enqueuedMs": 203.8484,
+      "startedMs": 203.9087,
+      "finishedMs": 236.2919,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 2,
+      "stage": "profile",
+      "attempt": 1,
+      "ordinal": 5,
+      "plannedMs": 12,
+      "enqueuedMs": 236.3604,
+      "startedMs": 236.3866,
+      "finishedMs": 251.9573,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 2,
+      "stage": "metadata",
+      "attempt": 1,
+      "ordinal": 6,
+      "plannedMs": 24,
+      "enqueuedMs": 236.3745,
+      "startedMs": 236.4105,
+      "finishedMs": 267.6188,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 3,
+      "stage": "profile",
+      "attempt": 1,
+      "ordinal": 7,
+      "plannedMs": 12,
+      "enqueuedMs": 267.6978,
+      "startedMs": 267.7183,
+      "finishedMs": 283.1945,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 3,
+      "stage": "metadata",
+      "attempt": 1,
+      "ordinal": 8,
+      "plannedMs": 24,
+      "enqueuedMs": 267.7071,
+      "startedMs": 267.7475,
+      "finishedMs": 298.5028,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 4,
+      "stage": "profile",
+      "attempt": 1,
+      "ordinal": 9,
+      "plannedMs": 12,
+      "enqueuedMs": 298.5995,
+      "startedMs": 298.63,
+      "finishedMs": 313.9712,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 4,
+      "stage": "metadata",
+      "attempt": 1,
+      "ordinal": 10,
+      "plannedMs": 24,
+      "enqueuedMs": 298.6087,
+      "startedMs": 298.6477,
+      "finishedMs": 329.461,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 5,
+      "stage": "profile",
+      "attempt": 1,
+      "ordinal": 11,
+      "plannedMs": 12,
+      "enqueuedMs": 329.533,
+      "startedMs": 329.5757,
+      "finishedMs": 344.908,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 5,
+      "stage": "metadata",
+      "attempt": 1,
+      "ordinal": 12,
+      "plannedMs": 24,
+      "enqueuedMs": 329.5585,
+      "startedMs": 329.5941,
+      "finishedMs": 360.5456,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 6,
+      "stage": "profile",
+      "attempt": 1,
+      "ordinal": 13,
+      "plannedMs": 12,
+      "enqueuedMs": 360.6334,
+      "startedMs": 360.6604,
+      "finishedMs": 376.1375,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 6,
+      "stage": "metadata",
+      "attempt": 1,
+      "ordinal": 14,
+      "plannedMs": 24,
+      "enqueuedMs": 360.6477,
+      "startedMs": 360.7046,
+      "finishedMs": 391.4498,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 7,
+      "stage": "profile",
+      "attempt": 1,
+      "ordinal": 15,
+      "plannedMs": 12,
+      "enqueuedMs": 391.5261,
+      "startedMs": 391.5509,
+      "finishedMs": 406.6107,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 7,
+      "stage": "metadata",
+      "attempt": 1,
+      "ordinal": 16,
+      "plannedMs": 24,
+      "enqueuedMs": 391.5332,
+      "startedMs": 391.5719,
+      "finishedMs": 422.5425,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 8,
+      "stage": "profile",
+      "attempt": 1,
+      "ordinal": 17,
+      "plannedMs": 12,
+      "enqueuedMs": 422.6129,
+      "startedMs": 422.632,
+      "finishedMs": 438.2046,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 8,
+      "stage": "metadata",
+      "attempt": 1,
+      "ordinal": 18,
+      "plannedMs": 24,
+      "enqueuedMs": 422.6189,
+      "startedMs": 422.6504,
+      "finishedMs": 453.6476,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 9,
+      "stage": "profile",
+      "attempt": 1,
+      "ordinal": 19,
+      "plannedMs": 12,
+      "enqueuedMs": 453.7054,
+      "startedMs": 453.7284,
+      "finishedMs": 468.9436,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 9,
+      "stage": "metadata",
+      "attempt": 1,
+      "ordinal": 20,
+      "plannedMs": 24,
+      "enqueuedMs": 453.7147,
+      "startedMs": 453.747,
+      "finishedMs": 483.9488,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 10,
+      "stage": "profile",
+      "attempt": 1,
+      "ordinal": 21,
+      "plannedMs": 12,
+      "enqueuedMs": 483.9999,
+      "startedMs": 484.0182,
+      "finishedMs": 498.8934,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 10,
+      "stage": "metadata",
+      "attempt": 1,
+      "ordinal": 22,
+      "plannedMs": 24,
+      "enqueuedMs": 484.0064,
+      "startedMs": 484.0356,
+      "finishedMs": 514.0555,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 11,
+      "stage": "profile",
+      "attempt": 1,
+      "ordinal": 23,
+      "plannedMs": 12,
+      "enqueuedMs": 514.1281,
+      "startedMs": 514.1466,
+      "finishedMs": 529.3783,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    },
+    {
+      "operationId": 11,
+      "stage": "metadata",
+      "attempt": 1,
+      "ordinal": 24,
+      "plannedMs": 24,
+      "enqueuedMs": 514.1347,
+      "startedMs": 514.1766,
+      "finishedMs": 545.1133,
+      "status": "success",
+      "reason": null,
+      "commitCreated": false
+    }
+  ],
+  "functional": {
+    "pass": true
+  },
+  "resource": {
+    "pass": true,
+    "failures": []
+  },
+  "cost": {
+    "valid": true,
+    "allAttempts": {
+      "totalMicroUsd": 36000,
+      "perSuccessMicroUsd": 3000,
+      "budgetPerSuccessMicroUsd": 3000,
+      "pass": true,
+      "reason": null
+    },
+    "successOnly": {
+      "totalMicroUsd": 36000,
+      "perSuccessMicroUsd": 3000,
+      "budgetPerSuccessMicroUsd": 3000,
+      "pass": true,
+      "reason": null
+    }
+  }
+}

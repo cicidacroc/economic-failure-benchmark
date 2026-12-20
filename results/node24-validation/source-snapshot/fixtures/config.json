@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "operations": 12,
+  "warmupOperations": 3,
+  "seed": 2002,
+  "pairs": 12,
+  "conditions": [
+    {"id":"EFB-001-headroom","caseId":"EFB-001","capacity":8},
+    {"id":"EFB-001-constrained","caseId":"EFB-001","capacity":2},
+    {"id":"EFB-002","caseId":"EFB-002","capacity":8}
+  ],
+  "delaysMs":{"profile":12,"metadata":24,"lookup":12,"transform":18,"publish":10},
+  "pricingMicroUsd":{"profile":1000,"metadata":2000,"lookup":2000,"transform":10000,"publish":1000},
+  "unitBudgetsMicroUsd":{"EFB-001":{"allAttempts":3000,"successOnly":3000},"EFB-002":{"allAttempts":13500,"successOnly":13000}},
+  "failureSchedule":{"stage":"publish","operationIdModulo":2,"remainder":0,"attempt":1,"beforeCommit":true},
+  "maxRecoveryAttempts":2
+}

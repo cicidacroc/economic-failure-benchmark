@@ -1,0 +1,474 @@
+{
+  "config": {
+    "schemaVersion": 1,
+    "operations": 12,
+    "warmupOperations": 3,
+    "seed": 2002,
+    "pairs": 12,
+    "conditions": [
+      {
+        "id": "EFB-001-headroom",
+        "caseId": "EFB-001",
+        "capacity": 8
+      },
+      {
+        "id": "EFB-001-constrained",
+        "caseId": "EFB-001",
+        "capacity": 2
+      },
+      {
+        "id": "EFB-002",
+        "caseId": "EFB-002",
+        "capacity": 8
+      }
+    ],
+    "delaysMs": {
+      "profile": 12,
+      "metadata": 24,
+      "lookup": 12,
+      "transform": 18,
+      "publish": 10
+    },
+    "pricingMicroUsd": {
+      "profile": 1000,
+      "metadata": 2000,
+      "lookup": 2000,
+      "transform": 10000,
+      "publish": 1000
+    },
+    "unitBudgetsMicroUsd": {
+      "EFB-001": {
+        "allAttempts": 3000,
+        "successOnly": 3000
+      },
+      "EFB-002": {
+        "allAttempts": 13500,
+        "successOnly": 13000
+      }
+    },
+    "failureSchedule": {
+      "stage": "publish",
+      "operationIdModulo": 2,
+      "remainder": 0,
+      "attempt": 1,
+      "beforeCommit": true
+    },
+    "maxRecoveryAttempts": 2
+  },
+  "schedule": [
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 0,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 0,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 1,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 1,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 2,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 2,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 3,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 3,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 4,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 4,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 5,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 5,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 6,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 6,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 7,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 7,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 8,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 8,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 9,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 9,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 10,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 10,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 11,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-headroom",
+      "pair": 11,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 0,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 0,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 1,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 1,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 2,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 2,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 3,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 3,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 4,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 4,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 5,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 5,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 6,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 6,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 7,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 7,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 8,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 8,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 9,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 9,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 10,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 10,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 11,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-001-constrained",
+      "pair": 11,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 0,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 0,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 1,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 1,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 2,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 2,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 3,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 3,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 4,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 4,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 5,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 5,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 6,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 6,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 7,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 7,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 8,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 8,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 9,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 9,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 10,
+      "revision": "candidate"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 10,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 11,
+      "revision": "baseline"
+    },
+    {
+      "condition": "EFB-002",
+      "pair": 11,
+      "revision": "candidate"
+    }
+  ],
+  "sourceHashes": {
+    "src/analyze.ts": "0f24c2c122fcbd7c1d9c308ba7b7d2b0370f7e1c1850d7a0119c243bc0d41fc5",
+    "src/audit.ts": "2ecde2501a8d4887d249b1257f988759b27632e28a942d05d5c96e8e584a5775",
+    "src/benchmark.ts": "63e9faea0188040b50b1e6b86a04b647e4c76b71c53491ebea94f294d26c6590",
+    "src/config.ts": "3b0b3e1bbc8b19fce5015e640b7e8f3e5306e34fa9df6943b1616b7fbe740524",
+    "src/evaluation.ts": "868c28a3505ded981d7df235d8caadaff08a85525aaa92a1acff71ea72eca03d",
+    "src/run.ts": "171b4240049de6a024671be7567ee0e50a50fad136f105d394b0383d4f95ee54",
+    "src/service.ts": "23275fb586cd10b24b3147ff3d24814feda338e6bd31fafd875fbabcabdf2526",
+    "src/workload.ts": "4921011f65926d40b817526dc26d7a6111a08ddb4f5caccc04bb82b9112c42f7",
+    "fixtures/config.json": "125d10c9a0a5fcb6c334e68efd749366c1b4b0cda1758450a58b74369512d8be",
+    "protocol.md": "e9c57947bd487c5235c966de20e6091e3851c4942b02d63ddc3aba9c9a3e238c"
+  },
+  "node": {
+    "node": "24.24.0",
+    "acorn": "8.19.0",
+    "ada": "4.0.0",
+    "amaro": "1.1.11",
+    "ares": "1.34.9",
+    "brotli": "1.2.1",
+    "cldr": "48.0",
+    "icu": "78.3",
+    "llhttp": "9.5.0",
+    "merve": "1.2.2",
+    "modules": "137",
+    "napi": "10",
+    "nbytes": "0.1.5",
+    "ncrypto": "0.0.1",
+    "nghttp2": "1.71.0",
+    "nghttp3": "",
+    "ngtcp2": "",
+    "openssl": "3.5.10",
+    "simdjson": "5.3.0",
+    "simdutf": "6.4.0",
+    "sqlite": "3.54.1",
+    "tz": "2026e",
+    "undici": "7.30.4",
+    "unicode": "17.0",
+    "uv": "1.52.1",
+    "uvwasi": "0.0.23",
+    "v8": "13.6.233.17-node.66",
+    "zlib": "1.4-02826db",
+    "zstd": "1.6.0"
+  },
+  "platform": "win32",
+  "release": "10.0.26300",
+  "arch": "x64",
+  "cpu": "AMD Ryzen 7 5700G with Radeon Graphics         ",
+  "logicalCpus": 16,
+  "ramBytes": 33607794688,
+  "runDateUtc": "2026-12-20",
+  "provenance": {
+    "kind": "sanitized-public-copy",
+    "note": "Source/config/protocol and raw workload/log bytes unchanged. Command paths normalized and precise start/end times omitted."
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+*.log
+# Keep the included reference-run accessible; do not check in private local runs by default.
+results/*
+!results/reference-run/
+!results/reference-run/**
+!results/node24-validation/
+!results/node24-validation/**

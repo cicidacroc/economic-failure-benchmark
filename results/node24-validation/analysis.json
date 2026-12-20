@@ -1,0 +1,1024 @@
+{
+  "conditions": {
+    "EFB-001-headroom": {
+      "validPairs": 12,
+      "expectedAgreement": true,
+      "agreementErrors": [],
+      "baseline": {
+        "runs": 12,
+        "functionalPass": 12,
+        "attempts": {
+          "n": 12,
+          "median": 24,
+          "min": 24,
+          "max": 24,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "completed": {
+          "n": 12,
+          "median": 24,
+          "min": 24,
+          "max": 24,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "failed": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "mad": 0,
+          "relativeMad": null
+        },
+        "stages": {
+          "profile": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "pending": 0
+          },
+          "metadata": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "pending": 0
+          }
+        },
+        "allCostMicroUsd": {
+          "n": 12,
+          "median": 36000,
+          "min": 36000,
+          "max": 36000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "successCostMicroUsd": {
+          "n": 12,
+          "median": 36000,
+          "min": 36000,
+          "max": 36000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "costPerSuccessMicroUsd": {
+          "n": 12,
+          "median": 3000,
+          "min": 3000,
+          "max": 3000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "successCostPerSuccessMicroUsd": {
+          "n": 12,
+          "median": 3000,
+          "min": 3000,
+          "max": 3000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "resourcePass": 12,
+        "costAllPass": 12,
+        "costSuccessPass": 12,
+        "recovered": null,
+        "repeatedSuccessfulWork": null,
+        "peakActive": {
+          "n": 12,
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "medianQueuedMs": {
+          "n": 12,
+          "median": 0.016775000000009754,
+          "min": 0.015899999999987813,
+          "max": 0.018949999999989586,
+          "mad": 0.0007000000000232376,
+          "relativeMad": 0.041728763041599434
+        },
+        "medianServiceMs": {
+          "n": 12,
+          "median": 22.99217500000001,
+          "min": 22.743049999999982,
+          "max": 23.37994999999998,
+          "mad": 0.13217499999997528,
+          "relativeMad": 0.005748694936428381
+        }
+      },
+      "candidate": {
+        "runs": 12,
+        "functionalPass": 12,
+        "attempts": {
+          "n": 12,
+          "median": 72,
+          "min": 72,
+          "max": 72,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "completed": {
+          "n": 12,
+          "median": 72,
+          "min": 72,
+          "max": 72,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "failed": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "mad": 0,
+          "relativeMad": null
+        },
+        "stages": {
+          "profile": {
+            "attempts": 36,
+            "completed": 36,
+            "failed": 0,
+            "pending": 0
+          },
+          "metadata": {
+            "attempts": 36,
+            "completed": 36,
+            "failed": 0,
+            "pending": 0
+          }
+        },
+        "allCostMicroUsd": {
+          "n": 12,
+          "median": 108000,
+          "min": 108000,
+          "max": 108000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "successCostMicroUsd": {
+          "n": 12,
+          "median": 108000,
+          "min": 108000,
+          "max": 108000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "costPerSuccessMicroUsd": {
+          "n": 12,
+          "median": 9000,
+          "min": 9000,
+          "max": 9000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "successCostPerSuccessMicroUsd": {
+          "n": 12,
+          "median": 9000,
+          "min": 9000,
+          "max": 9000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "resourcePass": 0,
+        "costAllPass": 0,
+        "costSuccessPass": 0,
+        "recovered": null,
+        "repeatedSuccessfulWork": null,
+        "peakActive": {
+          "n": 12,
+          "median": 6,
+          "min": 6,
+          "max": 6,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "medianQueuedMs": {
+          "n": 12,
+          "median": 0.025375000000003922,
+          "min": 0.023350000000007753,
+          "max": 0.02759999999997831,
+          "mad": 0.0010749999999930537,
+          "relativeMad": 0.04236453201942414
+        },
+        "medianServiceMs": {
+          "n": 12,
+          "median": 22.842925,
+          "min": 22.705250000000035,
+          "max": 23.382800000000003,
+          "mad": 0.10907499999998294,
+          "relativeMad": 0.004775001450120023
+        }
+      },
+      "performance": [
+        {
+          "key": "wallPerSuccessMs",
+          "baseline": {
+            "n": 12,
+            "median": 30.92279166666667,
+            "min": 30.679258333333337,
+            "max": 31.258266666666668,
+            "mad": 0.07595833333333246,
+            "relativeMad": 0.002456386672721144
+          },
+          "candidate": {
+            "n": 12,
+            "median": 30.932,
+            "min": 30.630458333333337,
+            "max": 31.11905,
+            "mad": 0.11175000000000246,
+            "relativeMad": 0.0036127634811846136
+          },
+          "pairedDeltas": [
+            -0.006773269213662281,
+            0.006027167231400954,
+            0.008857217653054805,
+            -0.009721855517897282,
+            -0.0005090016481700266,
+            0.0002908557959626634,
+            0.0029732357176170954,
+            0.0005071771622293664,
+            0.0010238392111827643,
+            -0.0026684105434418015,
+            -0.006542802543966886,
+            -0.006901182757130364
+          ],
+          "medianDelta": -0.00010907292610368158,
+          "ci95": [
+            -0.006658035878814583,
+            0.00199853746439993
+          ],
+          "resolutionLimited": false,
+          "decision": "no-alert",
+          "equivalenceWithin10Percent": true,
+          "repeatable": true
+        },
+        {
+          "key": "p95Ms",
+          "baseline": {
+            "n": 12,
+            "median": 31.762299999999996,
+            "min": 31.249900000000025,
+            "max": 32.3537,
+            "mad": 0.44794999999999163,
+            "relativeMad": 0.014103197816278785
+          },
+          "candidate": {
+            "n": 12,
+            "median": 31.69369999999998,
+            "min": 31.377200000000016,
+            "max": 32.17830000000001,
+            "mad": 0.11965000000003556,
+            "relativeMad": 0.0037751982255159744
+          },
+          "pairedDeltas": [
+            -0.009886243511461501,
+            0.01965491228967542,
+            0.001338043245559195,
+            -0.00444874031068776,
+            -0.02695784064879614,
+            0.0006488945168414695,
+            0.0033375918236977498,
+            -0.018038122378583932,
+            0.029708895068463637,
+            -0.019030674503738965,
+            -0.010236232717999338,
+            -0.019679356851303398
+          ],
+          "medianDelta": -0.0071674919110746305,
+          "ci95": [
+            -0.018534398441161448,
+            0.0023378175346284724
+          ],
+          "resolutionLimited": false,
+          "decision": "no-alert",
+          "equivalenceWithin10Percent": true,
+          "repeatable": true
+        },
+        {
+          "key": "cpuPerSuccessUs",
+          "baseline": {
+            "n": 12,
+            "median": 0,
+            "min": 0,
+            "max": 1333.3333333333333,
+            "mad": 0,
+            "relativeMad": null
+          },
+          "candidate": {
+            "n": 12,
+            "median": 0,
+            "min": 0,
+            "max": 1333.3333333333333,
+            "mad": 0,
+            "relativeMad": null
+          },
+          "pairedDeltas": [
+            -1,
+            -1,
+            -1
+          ],
+          "medianDelta": -1,
+          "ci95": null,
+          "resolutionLimited": true,
+          "decision": "inconclusive",
+          "equivalenceWithin10Percent": false,
+          "repeatable": false
+        }
+      ],
+      "latencyEquivalentWithin10Percent": true,
+      "functional": "no-alert",
+      "performanceGate": "no-alert-with-inconclusive-metric",
+      "resourceGate": "alert",
+      "economicAllGate": "alert",
+      "economicSuccessGate": "alert"
+    },
+    "EFB-001-constrained": {
+      "validPairs": 12,
+      "expectedAgreement": true,
+      "agreementErrors": [],
+      "baseline": {
+        "runs": 12,
+        "functionalPass": 12,
+        "attempts": {
+          "n": 12,
+          "median": 24,
+          "min": 24,
+          "max": 24,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "completed": {
+          "n": 12,
+          "median": 24,
+          "min": 24,
+          "max": 24,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "failed": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "mad": 0,
+          "relativeMad": null
+        },
+        "stages": {
+          "profile": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "pending": 0
+          },
+          "metadata": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "pending": 0
+          }
+        },
+        "allCostMicroUsd": {
+          "n": 12,
+          "median": 36000,
+          "min": 36000,
+          "max": 36000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "successCostMicroUsd": {
+          "n": 12,
+          "median": 36000,
+          "min": 36000,
+          "max": 36000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "costPerSuccessMicroUsd": {
+          "n": 12,
+          "median": 3000,
+          "min": 3000,
+          "max": 3000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "successCostPerSuccessMicroUsd": {
+          "n": 12,
+          "median": 3000,
+          "min": 3000,
+          "max": 3000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "resourcePass": 12,
+        "costAllPass": 12,
+        "costSuccessPass": 12,
+        "recovered": null,
+        "repeatedSuccessfulWork": null,
+        "peakActive": {
+          "n": 12,
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "medianQueuedMs": {
+          "n": 12,
+          "median": 0.01757499999999368,
+          "min": 0.015199999999992997,
+          "max": 0.019000000000005457,
+          "mad": 0.0005749999999977717,
+          "relativeMad": 0.03271692745365454
+        },
+        "medianServiceMs": {
+          "n": 12,
+          "median": 22.822625000000016,
+          "min": 22.63609999999997,
+          "max": 23.12560000000002,
+          "mad": 0.06985000000002373,
+          "relativeMad": 0.003060559422942088
+        }
+      },
+      "candidate": {
+        "runs": 12,
+        "functionalPass": 12,
+        "attempts": {
+          "n": 12,
+          "median": 72,
+          "min": 72,
+          "max": 72,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "completed": {
+          "n": 12,
+          "median": 72,
+          "min": 72,
+          "max": 72,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "failed": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "mad": 0,
+          "relativeMad": null
+        },
+        "stages": {
+          "profile": {
+            "attempts": 36,
+            "completed": 36,
+            "failed": 0,
+            "pending": 0
+          },
+          "metadata": {
+            "attempts": 36,
+            "completed": 36,
+            "failed": 0,
+            "pending": 0
+          }
+        },
+        "allCostMicroUsd": {
+          "n": 12,
+          "median": 108000,
+          "min": 108000,
+          "max": 108000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "successCostMicroUsd": {
+          "n": 12,
+          "median": 108000,
+          "min": 108000,
+          "max": 108000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "costPerSuccessMicroUsd": {
+          "n": 12,
+          "median": 9000,
+          "min": 9000,
+          "max": 9000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "successCostPerSuccessMicroUsd": {
+          "n": 12,
+          "median": 9000,
+          "min": 9000,
+          "max": 9000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "resourcePass": 0,
+        "costAllPass": 0,
+        "costSuccessPass": 0,
+        "recovered": null,
+        "repeatedSuccessfulWork": null,
+        "peakActive": {
+          "n": 12,
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "medianQueuedMs": {
+          "n": 12,
+          "median": 22.859825,
+          "min": 22.695150000000012,
+          "max": 23.11930000000001,
+          "mad": 0.0775000000000432,
+          "relativeMad": 0.0033902271780314676
+        },
+        "medianServiceMs": {
+          "n": 12,
+          "median": 22.922849999999983,
+          "min": 22.85349999999994,
+          "max": 23.056050000000027,
+          "mad": 0.0560249999999769,
+          "relativeMad": 0.00244406781879116
+        }
+      },
+      "performance": [
+        {
+          "key": "wallPerSuccessMs",
+          "baseline": {
+            "n": 12,
+            "median": 30.89078333333333,
+            "min": 30.703425,
+            "max": 31.023799999999994,
+            "mad": 0.06532083333333105,
+            "relativeMad": 0.0021145735486366017
+          },
+          "candidate": {
+            "n": 12,
+            "median": 77.14318333333334,
+            "min": 77.05089166666666,
+            "max": 77.66754166666668,
+            "mad": 0.08656249999999943,
+            "relativeMad": 0.0011221017367920314
+          },
+          "pairedDeltas": [
+            1.5154916213202059,
+            1.49874155320976,
+            1.4874385692499055,
+            1.4881483149279489,
+            1.4960025436886082,
+            1.4997170120363128,
+            1.5160694578525327,
+            1.494217742466026,
+            1.4856400569885069,
+            1.5018213875543909,
+            1.5131994180039685,
+            1.5084092864870842
+          ],
+          "medianDelta": 1.4992292826230365,
+          "ci95": [
+            1.4911830286969874,
+            1.5108043522455263
+          ],
+          "resolutionLimited": false,
+          "decision": "alert",
+          "equivalenceWithin10Percent": false,
+          "repeatable": true
+        },
+        {
+          "key": "p95Ms",
+          "baseline": {
+            "n": 12,
+            "median": 31.715399999999974,
+            "min": 31.4495,
+            "max": 32.01320000000004,
+            "mad": 0.13290000000000646,
+            "relativeMad": 0.004190393310505513
+          },
+          "candidate": {
+            "n": 12,
+            "median": 78.45935000000003,
+            "min": 77.9217000000001,
+            "max": 79.11949999999996,
+            "mad": 0.23439999999999372,
+            "relativeMad": 0.00298753430916766
+          },
+          "pairedDeltas": [
+            1.4940496807959618,
+            1.4570100066961644,
+            1.4637760114878873,
+            1.4771482875376027,
+            1.4785729796414215,
+            1.4777743730038653,
+            1.5031637760299663,
+            1.4599912866686058,
+            1.4519916168866995,
+            1.4585046168455453,
+            1.4909412059966276,
+            1.4876643507845886
+          ],
+          "medianDelta": 1.477461330270734,
+          "ci95": [
+            1.4592479517570756,
+            1.489302778390608
+          ],
+          "resolutionLimited": false,
+          "decision": "alert",
+          "equivalenceWithin10Percent": false,
+          "repeatable": true
+        },
+        {
+          "key": "cpuPerSuccessUs",
+          "baseline": {
+            "n": 12,
+            "median": 0,
+            "min": 0,
+            "max": 0,
+            "mad": 0,
+            "relativeMad": null
+          },
+          "candidate": {
+            "n": 12,
+            "median": 1250,
+            "min": 0,
+            "max": 2583.3333333333335,
+            "mad": 1250,
+            "relativeMad": 1
+          },
+          "pairedDeltas": [],
+          "medianDelta": null,
+          "ci95": null,
+          "resolutionLimited": true,
+          "decision": "inconclusive",
+          "equivalenceWithin10Percent": false,
+          "repeatable": false
+        }
+      ],
+      "latencyEquivalentWithin10Percent": false,
+      "functional": "no-alert",
+      "performanceGate": "alert",
+      "resourceGate": "alert",
+      "economicAllGate": "alert",
+      "economicSuccessGate": "alert"
+    },
+    "EFB-002": {
+      "validPairs": 12,
+      "expectedAgreement": true,
+      "agreementErrors": [],
+      "baseline": {
+        "runs": 12,
+        "functionalPass": 12,
+        "attempts": {
+          "n": 12,
+          "median": 42,
+          "min": 42,
+          "max": 42,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "completed": {
+          "n": 12,
+          "median": 36,
+          "min": 36,
+          "max": 36,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "failed": {
+          "n": 12,
+          "median": 6,
+          "min": 6,
+          "max": 6,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "stages": {
+          "lookup": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "pending": 0
+          },
+          "transform": {
+            "attempts": 12,
+            "completed": 12,
+            "failed": 0,
+            "pending": 0
+          },
+          "publish": {
+            "attempts": 18,
+            "completed": 12,
+            "failed": 6,
+            "pending": 0
+          }
+        },
+        "allCostMicroUsd": {
+          "n": 12,
+          "median": 162000,
+          "min": 162000,
+          "max": 162000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "successCostMicroUsd": {
+          "n": 12,
+          "median": 156000,
+          "min": 156000,
+          "max": 156000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "costPerSuccessMicroUsd": {
+          "n": 12,
+          "median": 13500,
+          "min": 13500,
+          "max": 13500,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "successCostPerSuccessMicroUsd": {
+          "n": 12,
+          "median": 13000,
+          "min": 13000,
+          "max": 13000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "resourcePass": 12,
+        "costAllPass": 12,
+        "costSuccessPass": 12,
+        "recovered": 6,
+        "repeatedSuccessfulWork": 0,
+        "peakActive": {
+          "n": 12,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "medianQueuedMs": {
+          "n": 12,
+          "median": 0.0036999999999807187,
+          "min": 0.0034999999999740794,
+          "max": 0.00395000000003165,
+          "mad": 0.00010000000000331966,
+          "relativeMad": 0.027027027028065073
+        },
+        "medianServiceMs": {
+          "n": 12,
+          "median": 15.612499999999997,
+          "min": 15.36609999999996,
+          "max": 15.741799999999984,
+          "mad": 0.08024999999996396,
+          "relativeMad": 0.00514011208966943
+        }
+      },
+      "candidate": {
+        "runs": 12,
+        "functionalPass": 12,
+        "attempts": {
+          "n": 12,
+          "median": 54,
+          "min": 54,
+          "max": 54,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "completed": {
+          "n": 12,
+          "median": 48,
+          "min": 48,
+          "max": 48,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "failed": {
+          "n": 12,
+          "median": 6,
+          "min": 6,
+          "max": 6,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "stages": {
+          "lookup": {
+            "attempts": 18,
+            "completed": 18,
+            "failed": 0,
+            "pending": 0
+          },
+          "transform": {
+            "attempts": 18,
+            "completed": 18,
+            "failed": 0,
+            "pending": 0
+          },
+          "publish": {
+            "attempts": 18,
+            "completed": 12,
+            "failed": 6,
+            "pending": 0
+          }
+        },
+        "allCostMicroUsd": {
+          "n": 12,
+          "median": 234000,
+          "min": 234000,
+          "max": 234000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "successCostMicroUsd": {
+          "n": 12,
+          "median": 228000,
+          "min": 228000,
+          "max": 228000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "costPerSuccessMicroUsd": {
+          "n": 12,
+          "median": 19500,
+          "min": 19500,
+          "max": 19500,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "successCostPerSuccessMicroUsd": {
+          "n": 12,
+          "median": 19000,
+          "min": 19000,
+          "max": 19000,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "resourcePass": 0,
+        "costAllPass": 0,
+        "costSuccessPass": 0,
+        "recovered": 6,
+        "repeatedSuccessfulWork": 12,
+        "peakActive": {
+          "n": 12,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "mad": 0,
+          "relativeMad": 0
+        },
+        "medianQueuedMs": {
+          "n": 12,
+          "median": 0.0035750000000120963,
+          "min": 0.003400000000056025,
+          "max": 0.003899999999987358,
+          "mad": 0.00007499999998117346,
+          "relativeMad": 0.02097902097368383
+        },
+        "medianServiceMs": {
+          "n": 12,
+          "median": 15.69217500000002,
+          "min": 15.455849999999998,
+          "max": 15.841350000000034,
+          "mad": 0.13177500000000464,
+          "relativeMad": 0.00839749747883926
+        }
+      },
+      "performance": [
+        {
+          "key": "wallPerSuccessMs",
+          "baseline": {
+            "n": 12,
+            "median": 69.41324583333333,
+            "min": 68.66488333333335,
+            "max": 69.78808333333333,
+            "mad": 0.150266666666667,
+            "relativeMad": 0.002164812563692369
+          },
+          "candidate": {
+            "n": 12,
+            "median": 92.45835,
+            "min": 92.01253333333334,
+            "max": 93.25281666666667,
+            "mad": 0.13526666666666642,
+            "relativeMad": 0.0014630010882377463
+          },
+          "pairedDeltas": [
+            0.33646607812716534,
+            0.33252370942766185,
+            0.3453803222272549,
+            0.33327060374443085,
+            0.3248226671238923,
+            0.340710171537427,
+            0.34458540549475414,
+            0.3366248831665961,
+            0.3380585855063487,
+            0.32842484573587094,
+            0.33137884164495546,
+            0.3329423826507394
+          ],
+          "medianDelta": 0.3348683409357981,
+          "ci95": [
+            0.33195127553630865,
+            0.33938437852188785
+          ],
+          "resolutionLimited": false,
+          "decision": "alert",
+          "equivalenceWithin10Percent": false,
+          "repeatable": true
+        },
+        {
+          "key": "p95Ms",
+          "baseline": {
+            "n": 12,
+            "median": 78.04275000000004,
+            "min": 77.16070000000002,
+            "max": 78.17010000000005,
+            "mad": 0.10899999999995202,
+            "relativeMad": 0.0013966704146118885
+          },
+          "candidate": {
+            "n": 12,
+            "median": 125.07285000000007,
+            "min": 123.63700000000006,
+            "max": 126.5639000000001,
+            "mad": 0.5289499999999521,
+            "relativeMad": 0.004229135259970104
+          },
+          "pairedDeltas": [
+            0.5995527190983538,
+            0.6059092464634106,
+            0.6188007625643628,
+            0.6065976469143286,
+            0.5948502438724494,
+            0.6206589230172326,
+            0.5995658142083307,
+            0.6273541224388699,
+            0.5905335520081458,
+            0.5966322161542559,
+            0.6024174851194297,
+            0.6174233399175553
+          ],
+          "medianDelta": 0.6041633657914202,
+          "ci95": [
+            0.5980924676263049,
+            0.618112051240959
+          ],
+          "resolutionLimited": false,
+          "decision": "alert",
+          "equivalenceWithin10Percent": false,
+          "repeatable": true
+        },
+        {
+          "key": "cpuPerSuccessUs",
+          "baseline": {
+            "n": 12,
+            "median": 1333.3333333333333,
+            "min": 0,
+            "max": 6583.333333333333,
+            "mad": 1333.3333333333333,
+            "relativeMad": 1
+          },
+          "candidate": {
+            "n": 12,
+            "median": 0,
+            "min": 0,
+            "max": 2583.3333333333335,
+            "mad": 0,
+            "relativeMad": null
+          },
+          "pairedDeltas": [
+            -0.5,
+            -1,
+            -1,
+            0.9375000000000002,
+            -1,
+            -0.5,
+            -1,
+            -0.4838709677419355
+          ],
+          "medianDelta": -0.75,
+          "ci95": null,
+          "resolutionLimited": false,
+          "decision": "inconclusive",
+          "equivalenceWithin10Percent": false,
+          "repeatable": false
+        }
+      ],
+      "latencyEquivalentWithin10Percent": false,
+      "functional": "no-alert",
+      "performanceGate": "alert",
+      "resourceGate": "alert",
+      "economicAllGate": "alert",
+      "economicSuccessGate": "alert"
+    }
+  },
+  "records": 72,
+  "validRecords": 72,
+  "invalid": [],
+  "finished": {
+    "completed": 72,
+    "elapsedMs": 68828.0145,
+    "runDateUtc": "2026-12-20"
+  }
+}

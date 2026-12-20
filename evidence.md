@@ -1,0 +1,8 @@
+# Evidence provenance
+
+The reference-run is a distribution copy of completed local research. All workload JSON and subprocess stdout/stderr (216 files) copied byte-for-byte and SHA-256 checked against original audit. Six historical TypeScript source files and fixture JSON in measured snapshot unchanged; protocol snapshot redacted only for internal wording and hash updated. Runnable analysis and audit scripts were authored separately after the original workload run and copied unchanged.
+
+For public distribution, reference manifest omits precise start/end timestamps (date retained), retains non-identifying runtime/host specification, and rewrites command paths in runs.ndjson to portable relative paths. No measured duration, attempt, outcome, cost arithmetic, run order, threshold or status changed. Public manifest protocol hash denotes the redacted protocol, not the undistributed internal text. Derived analysis/audit regenerated. Original private evidence untouched.
+
+One can recreate numerical comparison and audit of included records without rerunning workloads. Audit hashes are integrity checks, not certification by an independent third party. Independent execution encouraged. Raw ledgers include intended transient failures; no unfavorable outcomes omitted.
+The additional Node 24 LTS validation (results/node24-validation) was a repeat of the same protocol and fixtures. Its 216 workload/log files and 10 measured source/config/protocol snapshot files were copied byte-for-byte and checked against original hashes. Invocation paths normalized and start/end time reduced to date. Derived analysis/audit regenerated; no quantitative result changed. See runtime-validation.md. Original reference-run unchanged.
